@@ -1,0 +1,132 @@
+import 'dart:ui';
+
+class AppColors {
+  AppColors._();
+  static const Color primaryColor = Color(0xffC20B25);
+  static const Color secondaryColor = Color.fromRGBO(255, 107, 63, 1);
+  static const Color whiteColor = Color(0xFFFFFFFF);
+  static const Color blackColor = Color(0xFF000000);
+  static Color lighBlack1C1C1C = const Color(0xff1C1C1C).withValues(alpha: 0.1);
+  static Color slelctMenuItembg = primaryColor.withAlpha(18);
+  static const Color menuItemTxt = Color(0xff64748B);
+  static const Color black1C1C1C = Color(0xFF1C1C1C);
+  static const Color blue64748B = Color(0xff64748B);
+  static const Color black080D1C = Color(0xff080D1C);
+  static const Color redE14D5A = Color(0XffE14D5A);
+  static const Color green0BC2AA = Color(0xff0BC2AA);
+  static const Color greyD0D0D0 = Color(0xffD0D0D0);
+  static const Color greyEBEEF1 = Color(0xffEBEEF1);
+
+  static const Color redFEE3E3 = Color(0xffFEE3E3);
+  static const Color greenDEF6DA = Color(0xffDEF6DA);
+
+  static const Color redC71026 = Color(0xffC71026);
+  static const Color green0B8A00 = Color(0xff0B8A00);
+
+  static const Color black252836 = Color(0xff252836);
+  static const Color redDB4437 = Color(0xffDB4437);
+
+  static const Color green7AD3C5 = Color(0xff7AD3C5);
+  static const Color yellowF9A825 = Color(0xffF9A825);
+
+  // Reports chart colors
+  static const Color chartRedE14D5A = Color(0xffE14D5A);
+  static const Color chartYellowF9A825 = Color(0xffF9A825);
+  static const Color chartBlue64CFF6 = Color(0xff64CFF6);
+  static const Color chartGreen7AD3C5 = Color(0xff7AD3C5);
+
+  static const Color orangeFEECEB = Color(0xffFEECEB);
+  static const Color orangeFF9A00 = Color(0xffFF9A00);
+
+  static const Color blue0066FF = Color(0xff0066FF);
+  static const Color orangeE7F0FF = Color(0xffE7F0FF);
+  static const Color black354665 = Color(0xFF354665);
+  static const Color transparentColor = Color(0x00000000);
+  static const Color greyEFEEF0 = Color(0xFFEFEEF0);
+  static const Color blackC348212E = Color(0xC348212E);
+  static const Color greyF0F0F0 = Color(0xFFF0F0F0);
+  static const Color orangeFF6B3F = Color(0xFFFF6B3F);
+  static const Color green2ECC71 = Color(0xFF2ECC71);
+  static const Color redE66767 = Color(0xFFE66767);
+  static const Color blackE3E3E3 = Color(0xFFE3E3E3);
+  static const Color greyFBFBFB = Color(0xFFFBFBFB);
+  static const Color greyF9FAFB = Color(0xFFF9FAFB);
+  static const Color black525252 = Color(0xFF525252);
+  static const Color greyD9D9D9 = Color(0xFFD9D9D9);
+  static const Color green5ADE4A = Color(0xFF5ADE4A);
+  static const Color black2D303E = Color(0xFF2D303E);
+  static const Color whiteE7E7E7 = Color(0xFFE7E7E7);
+  static const Color greyEFF4F5 = Color(0xFFEFF4F5);
+  static const Color greyEAECF0 = Color(0xFFEAECF0);
+  static const Color greyDCDCDC = Color(0xFFDCDCDC);
+  static const Color blue021C771A = Color(0x021C771A);
+  static const Color blue4B72D2 = Color(0xFF4B72D2);
+  static const Color black0A0A0A = Color(0xFF0A0A0A);
+  static const Color black4B4B4B = Color(0xFF4B4B4B);
+  static const Color whiteF4F4F4 = Color(0xFFF4F4F4);
+  static const Color greyDBDBDB = Color(0xFFDBDBDB);
+  static const Color black393939 = Color(0xFF393939);
+  static const Color grey4A4A4A = Color(0xFF4A4A4A);
+  static const Color black1B1B1B = Color(0xFF1B1B1B);
+  static const Color grey8E8E8E = Color(0xFF8E8E8E);
+  static const Color greyD5D5D5 = Color(0xFFD5D5D5);
+  static const Color yellowFBBC05 = Color(0xFFFBBC05);
+  static const Color greyDBDEE1 = Color(0xFFDBDEE1);
+  static const Color green28A745 = Color(0xFF28A745);
+  static const Color greyF9F9F9 = Color(0xFFF9F9F9);
+  static const Color grey8C8C8C = Color(0xFF8C8C8C);
+  static const Color black131216 = Color(0xFF131216);
+  static const Color orangeFFD1C4 = Color(0xFFFFD1C4);
+  static const Color grey969696 = Color(0xFF969696);
+  static const Color grey0B0B0BEB = Color(0x0B0B0BEB);
+  static const Color greyF9F9FA = Color(0xFFF9F9FA);
+  static const Color grey676767 = Color(0xFF676767);
+  static const Color black2E2E2E = Color(0xFF2E2E2E);
+  static const Color redD32F2F = Color(0xFFD32F2F);
+  static const Color greyB1B1B1 = Color(0xffB1B1B1);
+  static const Color greyFAFAFA = Color(0xffFAFAFA);
+  static const Color green4CAF50 = Color(0xFF4CAF50);
+  static const Color orangeE59E03 = Color(0xFFE59E03);
+  static const Color orangeFF4B26 = Color(0xFFFF4B26);
+  static const Color orangeFF9800 = Color(0xFFFF9800);
+  static const Color blue007BFF = Color(0xFF007BFF);
+  static const Color grey616161 = Color(0xFF616161);
+  static const Color purple6F42C1 = Color(0xFF6F42C1);
+
+  static const Color whiteF1F1F1 = Color(0xFFF1F1F1);
+  static const Color greyA6A6A6 = Color(0xFFA6A6A6);
+  static const Color greyF7F7F7 = Color(0xFFF7F7F7);
+  static const Color greyE2E2E2 = Color(0xFFE2E2E2);
+  static const Color green00CC99 = Color(0xFF00CC99);
+  static const Color yellowF2C94C = Color(0xFFF2C94C);
+  static const Color redDE1B1B = Color(0xFFDE1B1B);
+  static const Color black282828 = Color(0xFF282828);
+  static const Color black212121 = Color(0xFF212121);
+  static const Color black0E0E0E = Color(0xFF0E0E0E);
+  static const Color grey848584 = Color(0xFF848584);
+  static const Color yellowE0B100 = Color(0xFFE0B100);
+  static const Color redB42B30 = Color(0xFFB42B30);
+  static const Color black3A3A3A = Color(0xFF3A3A3A);
+  static const Color grey595959 = Color(0xFF595959);
+  static const Color orangeFF4500 = Color(0xFFFF4500);
+  static const Color green9DB30D = Color(0xFF9DB30D);
+  static const Color green3E9353 = Color(0xFF3E9353);
+  static const Color redB7001A = Color(0xFFB7001A);
+  static const Color blue002863 = Color(0xFF002863);
+  static const Color orangee27000 = Color(0xFFe27000);
+  static const Color orange983a08 = Color(0xFF983a08);
+  static const Color green4FA085 = Color(0xFF4FA085);
+  static const Color red9F0D19 = Color(0xFF9F0D19);
+  static const Color green00360E = Color(0xFF00360E);
+  static const Color grey4D4D4D = Color(0xFF4D4D4D);
+  static const Color greyE3E3E3 = Color(0xFFE3E3E3);
+  static const Color black292929 = Color(0xFF292929);
+  static const Color blue001C465E = Color(0xFF001C465E);
+  static const Color black2F2F2F = Color(0xFF2F2F2F);
+  static const Color orange261C0D = Color(0xFF261C0D);
+  static const Color orange24120B = Color(0xFF24120B);
+  static const Color green010B03 = Color(0xFF010B03);
+  static const Color red190A0A = Color(0xff190A0A);
+  static const Color orangeC02C00 = Color(0xFFC02C00);
+  static const Color orangeFFD0C2 = Color(0xFFFFD0C2);
+}
